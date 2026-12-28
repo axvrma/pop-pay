@@ -1,3 +1,5 @@
+import { startLandingAnalytics } from "../landingAnalytics";
+import { useEffect } from "react";
 import {
   ArrowDown,
   ArrowRight,
@@ -31,6 +33,9 @@ const journey = [
   ['05', 'Settle the balance', 'Close the loop with a receipt and a clear record.', ShieldCheck],
 ] as const
 export default function Landing() {
+  useEffect(() => {
+    if (import.meta.env.PROD) return startLandingAnalytics(import.meta.env.VITE_GA_MEASUREMENT_ID);
+  }, []);
   const sample = seed()
   const w = sample.merchants[0]
   const r = w.requests.find((r) => r.id === 'kirana-pending-1')!
