@@ -58,3 +58,11 @@ Lighthouse 13.6.0 measured 100 for Performance, Accessibility, Best Practices an
 - [PopCard](docs/POPCARD.md) · [PopAI](docs/POPAI.md) · [Demo mode](docs/DEMO_MODE.md) · [Security](docs/SECURITY.md)
 
 Designed and built by [Abhishek Verma](https://axvrma.com). [Source repository](https://github.com/axvrma/pop-pay).
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE). Copyright 2026 [Abhishek Verma](https://axvrma.com).
+
+You are welcome to use, change and share this code. If you redistribute it or something built from it, keep the license and the attribution in [NOTICE](NOTICE), and state what you changed. Suggested credit:
+
+> Based on [PopPay](https://github.com/axvrma/pop-pay) by [Abhishek Verma](https://axvrma.com)
