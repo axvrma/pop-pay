@@ -2,6 +2,8 @@
   "name": "pop-pay",
   "version": "2.0.0",
   "private": true,
+  "license": "Apache-2.0",
+  "author": "Abhishek Verma (https://axvrma.com)",
   "type": "module",
   "engines": {
     "node": "^24.0.0"
